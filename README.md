@@ -38,3 +38,7 @@ A successful installation command alone does **not** prove that the rendering wo
 ## Portfolio evidence to add
 
 A sanitized command transcript, dependency versions, one sample input, a generated output and a short failure/recovery example would turn this guide into a verifiable case study. Add those artifacts only after running the workflow successfully.
+
+## Community and contributions
+
+Share reproducible Linux installation and rendering reports, including tool versions and sanitized sample outputs. Open a GitHub issue with relevant versions, expected behavior and reproducible steps, where applicable. If this repository is useful to your work, consider starring it.
